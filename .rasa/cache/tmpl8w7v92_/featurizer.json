@@ -1,0 +1,64 @@
+{
+  "type": "MaxHistoryTrackerFeaturizer",
+  "state_featurizer": {
+    "action_texts": [],
+    "entity_tag_specs": [],
+    "feature_states": {
+      "intent": {
+        "affirm": 0,
+        "back": 1,
+        "check_balance": 2,
+        "deny": 3,
+        "goodbye": 4,
+        "greet": 5,
+        "inform": 6,
+        "nlu_fallback": 7,
+        "out_of_scope": 8,
+        "restart": 9,
+        "session_start": 10,
+        "transfer_money": 11
+      },
+      "action_name": {
+        "action_listen": 0,
+        "action_restart": 1,
+        "action_session_start": 2,
+        "action_default_fallback": 3,
+        "action_deactivate_loop": 4,
+        "action_revert_fallback_events": 5,
+        "action_default_ask_affirmation": 6,
+        "action_default_ask_rephrase": 7,
+        "action_two_stage_fallback": 8,
+        "action_unlikely_intent": 9,
+        "action_back": 10,
+        "...": 11,
+        "action_extract_slots": 12,
+        "utter_ask_account_type": 13,
+        "utter_ask_amount": 14,
+        "utter_ask_recipient": 15,
+        "utter_check_balance": 16,
+        "utter_goodbye": 17,
+        "utter_greet": 18,
+        "utter_iamabot": 19,
+        "utter_transfer_confirmation": 20,
+        "check_balance_form": 21,
+        "transfer_money_form": 22
+      },
+      "entities": {
+        "account_type": 0,
+        "amount": 1,
+        "recipient": 2
+      },
+      "slots": {
+        "account_type_0": 0,
+        "amount_0": 1,
+        "recipient_0": 2
+      },
+      "active_loop": {
+        "check_balance_form": 0,
+        "transfer_money_form": 1
+      }
+    }
+  },
+  "remove_duplicates": true,
+  "max_history": 5
+}

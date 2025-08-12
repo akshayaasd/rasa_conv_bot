@@ -1,0 +1,70 @@
+version: "3.1"
+
+intents:
+  - greet
+  - book_flight
+  - goodbye
+  - affirm
+  - deny
+  - mood_great
+  - mood_unhappy
+  - bot_challenge
+
+entities:
+  - destination
+  - date
+
+slots:
+  destination:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: destination
+
+  date:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: date
+
+forms:
+  flight_form:
+    required_slots:
+      - destination
+      - date
+
+responses:
+  utter_greet:
+    - text: "Hey! How are you?"
+
+  utter_book_flight:
+    - text: "Sure! I can help you book a flight."
+
+  utter_ask_destination:
+    - text: "Where do you want to fly to?"
+
+  utter_ask_date:
+    - text: "When do you want to travel?"
+
+  utter_slots_values:
+    - text: "Booking a flight to {destination} on {date}. Is that correct?"
+
+  utter_cheer_up:
+    - text: "Here is something to cheer you up:"
+      image: "https://i.imgur.com/nGF1K8f.jpg"
+
+  utter_did_that_help:
+    - text: "Did that help you?"
+
+  utter_happy:
+    - text: "Great, carry on!"
+
+  utter_goodbye:
+    - text: "Bye"
+
+  utter_iamabot:
+    - text: "I am a bot, powered by Rasa."
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
